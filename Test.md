@@ -1,6 +1,6 @@
 # Test the USEEIO Widgets
 
-Once [built](Build.md), the `build` folder contains
+Once [built](Build), the `build` folder contains
 some example HTML files that demonstrate the usage of these widgets.
   
  To test
