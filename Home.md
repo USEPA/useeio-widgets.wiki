@@ -4,8 +4,8 @@
 
 # USEEIO Widgets Wiki
 
-The widgets must be [built](Build) first from the source code. This can be [tested](Test)
-with a local copy of the USEEIO API and the example HTML pages.
+The widgets may be[built](Build) first from the source code, or you may embed a 
+[pre-built static copy](https://modelearth.github.io/eeio/charts). 
 
 See the [instructions on use](Use) of the widgets.
 
