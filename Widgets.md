@@ -1,10 +1,12 @@
-# Impact chart
+# Widgets 
+
+## Impact chart
 
 The impact chart widget shows for a selected set of sectors the LCIA results
 of these sectors in comparison to each other where a bar chart is generated
 for each LCIA category.
 
-![impact chart](../images/impact_chart.png)
+![impact chart](images/impact_chart.png)
 
 It is based on [D3](https://d3js.org/) as its only dependency. Here is
 a complete example regarding its usage:
@@ -78,4 +80,4 @@ chart.update(
      'OZON', 'PEST', 'REN', 'SMOG', 'WATR']);
           asJsonFiles: true,
 ```
-![impact chart options](../images/impact_chart_options.png)
+![impact chart options](images/impact_chart_options.png)
