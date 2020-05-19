@@ -4,8 +4,9 @@ In order to build and test the widgets you need to have a current version of
 [Node.js](https://nodejs.org) installed. Make sure that the `node` and `npm`
 commands are available in your systems path (you can test this via `node -v` and
 `npm -v` on the command line which should give you the respective version of
-these tools). The first step is then to install the build tools and
-dependencies:
+these tools). 
+
+The first step is then to install the build tools and dependencies:
 
 ```bash
 cd useeio-widgets
@@ -18,5 +19,27 @@ You can build the widget libraries via:
 npm run build
 ```
 
-This should create a `build` folder which contains in the `lib` sub-folder a
-small JavaScript library for each widget. 
+This should create a `build` folder with a `lib` sub-folder containing a small JavaScript library for each widget.  
+
+# View the Widgets
+
+Once built, the `build` folder contains example HTML files that demonstrate the usage of these widgets. 
+[View&nbsp;examples](https://modelearth.github.io/eeio/charts/useeio/)
+  
+To view these examples locally, you'll need some data that you can download from an instance of the
+[USEEIO API](https://github.com/USEPA/USEEIO_API) via the following command (add your API key):
+
+```bash
+cd useeio-widgets
+npm run download -- --endpoint https://path/to/api --apikey an-optional-api-key
+```
+
+This will mirror the static data of that API into the `build/api` folder.
+
+You can then start a server that hosts the examples with data using the following command:
+
+```
+npm run server
+```
+
+When you then open `http://localhost:8080` in your browser you should see the index page with links to the examples.
