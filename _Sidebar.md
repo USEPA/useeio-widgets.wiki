@@ -1,3 +1,3 @@
-# Widget Documentation
+Widget Documentation
 
-## Impact chart
+&nbsp;&nbsp;&nbsp;[Impact chart](Widgets#Impact-Chart)
