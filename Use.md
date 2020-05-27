@@ -1,9 +1,7 @@
 # Using the USEEIO Widgets
 
+## Communication between widgets
 
-
-
-### Communication between widgets
 The communication between the widgets is done via configuration objects and a
 set of methods that all widgets implement. There are widgets that display data
 based on a configuration (like the `ImpactChart` widget). Calling the `update`

@@ -1,4 +1,4 @@
-## Impact Chart
+# Impact Chart
 
 The impact chart widget shows for a selected set of sectors the LCIA results
 of these sectors in comparison to each other where a bar chart is generated
@@ -72,10 +72,11 @@ chart.update(
     // sector codes
     ['1111A0', '111200', '111400', '112120'],
     // indicator codes
-    ['ACID', 'ENRG', 'ETOX', 'EUTR', 'FOOD', 
-     'GCC', 'HAPS', 'HAZW', 'HC', 'HNC', 'HRSP', 
+    ['ACID', 'ENRG', 'ETOX', 'EUTR', 'FOOD',
+     'GCC', 'HAPS', 'HAZW', 'HC', 'HNC', 'HRSP',
      'HTOX', 'LAND', 'METL', 'MINE', 'MSW', 'NREN',
      'OZON', 'PEST', 'REN', 'SMOG', 'WATR']);
           asJsonFiles: true,
 ```
+
 ![impact chart options](images/impact_chart_options.png)
