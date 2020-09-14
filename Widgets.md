@@ -1,4 +1,8 @@
-# Impact Chart
+# Code Docs
+
+The documentation for the code can be found [here](https://useeiowidgets.imfast.io/apidoc/modules/_main_.html)
+
+## Impact Chart
 
 The impact chart widget shows for a selected set of sectors the LCIA results
 of these sectors in comparison to each other where a bar chart is generated
