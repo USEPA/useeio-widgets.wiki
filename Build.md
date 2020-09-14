@@ -32,7 +32,7 @@ To view these examples locally, you'll need some data that you can download from
 cd useeio-widgets
 npm run download -- --endpoint https://path/to/api --apikey an-optional-api-key
 ```
-[Request a USEEIO API key]()
+[Request a USEEIO API key](https://github.com/USEPA/useeio_api/wiki/Use-the-API#register-for-an-api-key)
 
 This will mirror the static data of that API into the `build/api` folder.
 
