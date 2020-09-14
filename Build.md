@@ -24,7 +24,6 @@ This should create a `build` folder with a `lib` sub-folder containing a small J
 ## View the Widgets
 
 Once built, the `build` folder contains example HTML files that demonstrate the usage of these widgets.
-[View&nbsp;examples](https://modelearth.github.io/eeio/charts/useeio/)
   
 To view these examples locally, you'll need some data that you can download from an instance of the
 [USEEIO API](https://github.com/USEPA/USEEIO_API) via the following command (add your API key):
@@ -33,6 +32,7 @@ To view these examples locally, you'll need some data that you can download from
 cd useeio-widgets
 npm run download -- --endpoint https://path/to/api --apikey an-optional-api-key
 ```
+[Request a USEEIO API key]()
 
 This will mirror the static data of that API into the `build/api` folder.
 
