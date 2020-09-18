@@ -1,10 +1,13 @@
 # Build the USEEIO Widgets
 
+## Pre-Build
 In order to build and test the widgets you need to have a current version of
 [Node.js](https://nodejs.org) installed. Make sure that the `node` and `npm`
 commands are available in your systems path (you can test this via `node -v` and
 `npm -v` on the command line which should give you the respective version of
 these tools).
+
+## Build
 
 The first step is then to install the build tools and dependencies:
 
@@ -42,4 +45,4 @@ You can then start a server that hosts the examples with data using the followin
 npm run server
 ```
 
-When you then open `http://localhost:8080` in your browser you should see the index page with links to the examples.
+This will give you one or more URLs on your local machine that you can copy and paste into your browser and load. Once loaded, you should see the index page with links to the examples.
