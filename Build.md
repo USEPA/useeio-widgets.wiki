@@ -1,5 +1,5 @@
 ## Pre-Build
-In order to build and test the widgets you need to have a current version of
+In order to build and test the USEEIO widgets you need to have a current version of
 [Node.js](https://nodejs.org) installed. Make sure that the `node` and `npm`
 commands are available in your systems path (you can test this via `node -v` and
 `npm -v` on the command line which should give you the respective version of
@@ -21,6 +21,7 @@ npm run build
 ```
 
 This should create a `build` folder with a `lib` sub-folder containing a small JavaScript library for each widget.  
+You will receive some warning messages that can be ignored.
 
 ## View the Widgets
 
